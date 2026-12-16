@@ -12,9 +12,11 @@ is no need to wait for the download to end.
   <a href="https://github.com/keshavbhatt/orion-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
-![Home: go on where you stopped](screenshots/store/01-home.png)
+<!-- screenshots:lead:begin -->
+![Watch torrents while they download](screenshots/store/01-home.png)
 
 <p align="center">Home: go on at the same second where you stopped, with the next episode ready.</p>
+<!-- screenshots:lead:end -->
 
 ## Install
 
@@ -67,10 +69,13 @@ itself: download the new file when a release appears.
   that keeps no history; and a lock with a passcode.
 - **Light and dark,** following your desktop, with larger text and controls when you want them.
 
+<!-- screenshots:begin -->
 | | |
 |---|---|
-| ![A film playing while it downloads](screenshots/store/02-player.png)<br>A film playing while it downloads. | ![A torrent and its files](screenshots/store/03-torrent.png)<br>A torrent and its files, ready to play or download. |
-| ![Downloads](screenshots/store/04-downloads.png)<br>Downloads, each in one line of words. | ![Feeds and rules](screenshots/store/05-feeds.png)<br>Feeds bring new items in, and your rules download them. |
+| ![A full player for every film](screenshots/store/02-player.png)<br>A film playing while it downloads, with subtitles, sound tracks, chapters and speed. | ![A whole season, episode by episode](screenshots/store/03-torrent.png)<br>A season in one torrent: what you watched, what is here and what plays next. |
+| ![Downloads that say what they do](screenshots/store/04-downloads.png)<br>Downloads, each in one line of words, and finished ones shared back. | ![New episodes download themselves](screenshots/store/05-feeds.png)<br>Feeds bring new items in, and your rules download them. |
+| ![Light or dark, as your desktop is](screenshots/store/06-light.png)<br>Light and dark follow your desktop, with larger text when you want it. | |
+<!-- screenshots:end -->
 
 Please download and share only what you are allowed to. Some films that anyone may watch and
 share are on the first page.
