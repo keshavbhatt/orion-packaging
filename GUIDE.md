@@ -33,7 +33,8 @@ plays.
 - **A small floating player** (Shift+P) stays on top while you do something else. Orion can float
   the film by itself when the window is minimized.
 - **Play on a TV** (C): Chromecast and DLNA TVs on your network are found by themselves. The
-  film plays on the TV and Orion becomes the remote.
+  film plays on the TV and Orion becomes the remote. Few TVs play H.264 in 10 bit: for such a film
+  Orion says so first, and you can try it anyway or search for another copy.
 - **Next episode**: in a series, the next one is made ready before the end, and Orion goes on to
   it.
 
@@ -69,7 +70,8 @@ share each one, so the counts are true.
 - **Best to watch now** is the result that should start soonest and play without stopping, with
   its reason. Ctrl+Enter plays it.
 - **Sort and filter** by kind, quality, site, size and words. More filters can ask for subtitles
-  or a language, for results that play at your speed, and leave out cinema recordings.
+  or a language, for results that play at your speed or on most TVs, and leave out cinema
+  recordings.
 - NSFW results are left out until you ask for them.
 - **Save** a result for later (Ctrl+S); it waits in Saved.
 

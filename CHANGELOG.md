@@ -3,7 +3,7 @@
 All notable changes to Orion are written here, in the form of
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [5.0.0] - unreleased
+## [5.0.0] - 2026-12-17
 
 Orion is new from the ground up: a new engine, a new player and a new look, with everything you
 kept in the old version carried over.
@@ -16,7 +16,7 @@ kept in the old version carried over.
 - **Zoom into the picture** and move it, and set its brightness, contrast and saturation.
 - **Subtitles that come too early or too late** can be fitted to the voices with one press.
 - **Subtitles are found online** when a film has none in your language, without signing in anywhere.
-- **Play on a TV**: the film goes to a Chromecast, or to a TV that knows DLNA, and Orion becomes the remote.
+- **Play on a TV**: the film goes to a Chromecast, or to a TV that knows DLNA, and Orion becomes the remote. When a TV cannot show a film, Orion says why, and a filter in the results finds a copy that most TVs play.
 - **Search across many sites**, with the number of people who really share each result checked while you look.
 - **NSFW results are marked**, and can be shown on their own or among the others.
 - **A film comes first**: when it falls behind, your other downloads slow down until it is well ahead again, and the player shows its pieces as they come in.
